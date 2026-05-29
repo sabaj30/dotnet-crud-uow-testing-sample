@@ -5,9 +5,9 @@ namespace CrudUowTest.Api.Repositories.Uow
 {
     public class UnitOfWork : IUnitOfWork
     {
-        private readonly AppDbcontext _context;
+        private readonly AppDbContext _context;
 
-        public UnitOfWork(AppDbcontext context, IUserRepository users)
+        public UnitOfWork(AppDbContext context, IUserRepository users)
         {
             _context = context;
             Users = users;

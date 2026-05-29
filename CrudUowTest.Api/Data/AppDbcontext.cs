@@ -5,9 +5,9 @@ using System;
 
 namespace CrudUowTest.Api.Data
 {
-    public class AppDbcontext : DbContext
+    public class AppDbContext : DbContext
     {
-        public AppDbcontext(DbContextOptions<AppDbcontext> options)
+        public AppDbContext(DbContextOptions<AppDbContext> options)
             : base(options)
         {
             

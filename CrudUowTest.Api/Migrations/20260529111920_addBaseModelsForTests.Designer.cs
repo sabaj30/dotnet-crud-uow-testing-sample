@@ -11,7 +11,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 
 namespace CrudUowTest.Api.Migrations
 {
-    [DbContext(typeof(AppDbcontext))]
+    [DbContext(typeof(AppDbContext))]
     [Migration("20260529111920_addBaseModelsForTests")]
     partial class addBaseModelsForTests
     {

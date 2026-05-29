@@ -6,8 +6,8 @@ namespace CrudUowTest.Api.Repositories.UserServices
 {
     public class UserRepository : IUserRepository
     {
-        private readonly AppDbcontext _dbcontext;
-        public UserRepository(AppDbcontext appDbcontext)
+        private readonly AppDbContext _dbcontext;
+        public UserRepository(AppDbContext appDbcontext)
         {
             _dbcontext = appDbcontext;
         }

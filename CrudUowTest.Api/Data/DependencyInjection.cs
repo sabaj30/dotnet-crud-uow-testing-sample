@@ -10,11 +10,11 @@ namespace CrudUowTest.Api.Data
             this IServiceCollection services,
             IConfiguration configuration)
         {
-            services.AddDbContext<AppDbcontext>(options =>
+            services.AddDbContext<AppDbContext>(options =>
                 options.UseSqlServer(configuration.GetConnectionString("DefaultConnection")));
 
             return services;
         }
     }
-    }
+}
 
